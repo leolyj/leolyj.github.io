@@ -7,6 +7,13 @@ author_profile: true
 <div class="publication-timeline" markdown="1">
 
 # Publications
+# 2027
+
+- J. He, J. Yang, F. Chen, Z. Zhou, M. Tan, J. Yang, and **Y. Lei**, "GEC: Graph-Guided Evidence Chain for Zero-Shot 3D Understanding," *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2027.*
+
+- H. Yu, J. Deng, C. Dai, W. Li, **Y. Lei**, and W. Li, "RASER3D: Retrieval-Augmented Semantic Restoration for Open-Vocabulary 3D Semantic Segmentation," *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2027.*
+
+- S. Tang, L. Zhu, P. He, H. Li, H. Ren, and **Y. Lei**, "Hierarchical Text-mapped Visual Outlier Exposure for Open-Set Generative Model Attribution," *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2027.*
 
 ## 2026
 
