@@ -27,6 +27,8 @@ redirect_from:
 <div class="news-section" markdown="1">
 
 ## News
+- **[Publications]: Dec. 1, 2026**, three papers were accepted by the AAAI Conference on Artificial Intelligence (**AAAI 2027**).
+
 - **[Services]: Oct. 29, 2026**, I will serve for the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2027) as an Area Chair.
 
 - **[Services]: Aug. 25, 2026**, I will serve for *Pattern Recognition* as an Associate Editor.
