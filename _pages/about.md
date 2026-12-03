@@ -31,6 +31,8 @@ redirect_from:
 
 - **[Services]: Oct. 29, 2026**, I will serve for the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2027) as an Area Chair.
 
+- **[Recognition]: Oct. 7, 2026**, included in the 2026 Stanford–Elsevier World's Top 2% Scientists List.
+
 - **[Services]: Aug. 25, 2026**, I will serve for *Pattern Recognition* as an Associate Editor.
 
 - **[Publications]: Jun. 17, 2026**, two paper was accepted by the European Conference on Computer Vision (**ECCV 2026**).
