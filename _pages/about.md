@@ -14,19 +14,35 @@ redirect_from:
 <span class="anchor" id="about-me"></span>
 
 
+
 <div class="profile-intro-card">
   <h1>Prof. Yinjie Lei</h1>
 
   <p>
     <strong>Yinjie Lei (雷印杰)</strong> is currently a Professor
     and Ph.D. supervisor at the School of Artificial Intelligence,
-    Sichuan University. His research focuses on multimodal learning,
-    multimodal large language models, and physical AI.
-    His work has been published in leading international
-    conferences and journals, including CVPR, ICCV, ECCV,
-    TPAMI, IJCV, and TIP.
+    Sichuan University. His research interests primarily focus on
+    <strong>Multimodal Learning, Multimodal Large Language Models,
+    and Physical AI</strong>, with particular emphasis on multimodal
+    perception and understanding, cross-modal reasoning, embodied
+    intelligence, and intelligent interaction with the physical world.
+  </p>
+
+  <p>
+    He has published research papers in leading international
+    conferences and journals, including
+    <strong>CVPR, ICCV, ECCV, AAAI, IEEE TPAMI, IJCV, and IEEE TIP</strong>.
+    His research contributions span multimodal representation learning,
+    3D scene understanding, vision-language models, and embodied
+    artificial intelligence. He serves as an <strong>Associate Editor of Pattern Recognition</strong>
+    and has undertaken academic service roles for major international
+    conferences, including <strong>CVPR, ICCV, AAAI, and ACM MM</strong>.
+    He was also included in the
+    <strong>2026 Stanford–Elsevier World's Top 2% Scientists List</strong>,
+    recognizing his research contributions and academic impact.
   </p>
 </div>
+
 
 
 
