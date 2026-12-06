@@ -17,15 +17,16 @@ google_scholar_stats_use_cdn : false
 author:
   name             : "Yinjie Lei"
   avatar           : "/images/yinjie.png"
-  bio              :
+  bio              : "Professor, Sichuan University"
   location         :
   employer         :
   email            : "yinjie@scu.edu.cn"
+  researchgate     : "https://www.researchgate.net/profile/Yinjie-Lei"
   googlescholar    :
-  github           :
+  github           : "https://github.com/leolyj"
   linkedin         :
   dblp             :
-  orcid            :
+  orcid            : "https://orcid.org/0000-0001-6856-3342"
 
 
 # Reading Files
