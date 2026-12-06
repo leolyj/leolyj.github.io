@@ -13,13 +13,21 @@ redirect_from:
 ---
 <span class="anchor" id="about-me"></span>
 
+
 <div class="profile-intro-card">
   <h1>Prof. Yinjie Lei</h1>
 
   <p>
-    <strong>Yinjie Lei</strong> is a Professor and Ph.D. supervisor at the School of Artificial Intelligence, Sichuan University. His research interests include Multimodal Learning, Multimodal Large Language Models, and Physical AI. He has published extensively in leading international journals and conferences, including CVPR, ICCV, ECCV, TPAMI, IJCV, and TIP.
+    <strong>Yinjie Lei (雷印杰)</strong> is currently a Professor
+    and Ph.D. supervisor at the School of Artificial Intelligence,
+    Sichuan University. His research focuses on multimodal learning,
+    multimodal large language models, and physical AI.
+    His work has been published in leading international
+    conferences and journals, including CVPR, ICCV, ECCV,
+    TPAMI, IJCV, and TIP.
   </p>
 </div>
+
 
 
 
