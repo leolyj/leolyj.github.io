@@ -28,12 +28,14 @@
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i> Website</a></li>
       {% endif %}
+      
       {% if author.email %}
         <li>
           <i class="fas fa-fw fa-envelope" aria-hidden="true"></i>
-          {{ author.email | replace: '@', ' [at] ' }}
+          {{ author.email | replace: '@', ' [at] ' | replace: '.', '[DOT]' }}
         </li>
       {% endif %}
+
       {% if author.keybase %}
         <li><a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i> Keybase</a></li>
       {% endif %}
