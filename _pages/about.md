@@ -53,7 +53,7 @@ redirect_from:
 ## News
 - **[Services]: Dec. 18, 2026**, I will serve as a **Student Program Chair** for the IEEE International Conference on Multimedia & Expo (**ICME 2027**).
 
-- **[Publications]: Dec. 17, 2026**, one paper, "**GeoRoute: Rerouting Video Diffusion Trajectories Via Single-State Geometry Injection**", was accepted by the International Conference on Learning Representations (**ICLR 2027**).
+- **[Publications]: Dec. 17, 2026**, one paper was accepted by the International Conference on Learning Representations (**ICLR 2027**).
 
 - **[Services]: Dec. 5, 2026**, I will serve as an Area Chair (Meta-Reviewer) for the International Conference on Pattern Recognition (**ICPR 2027**).
 
