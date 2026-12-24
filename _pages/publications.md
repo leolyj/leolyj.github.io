@@ -8,6 +8,7 @@ author_profile: true
 
 # Publications
 # 2027
+- J. Liu, P. Zeng, D. Peng, X. Wang, Y. Bin, **Y. Lei**, L. Gao, and J. Song, "GeoRoute: Rerouting Video Diffusion Trajectories Via Single-State Geometry Injection," *Proceedings of the International Conference on Learning Representations (ICLR), 2027.*
 
 - J. He, J. Yang, F. Chen, Z. Zhou, M. Tan, J. Yang, and **Y. Lei**, "GEC: Graph-Guided Evidence Chain for Zero-Shot 3D Understanding," *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2027.*
 
